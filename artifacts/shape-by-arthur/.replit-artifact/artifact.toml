@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Shape by Arthur"
+description = "A premium black-and-gold fitness PWA for Arthur to track workouts, nutrition, body progress, photos, and daily habits throughout his muscle-gain journey leading up to Christmas. Includes a modern dashboard with countdown timer, workout plans for each day of the week, meal plans tailored for gastritis/H. pylori, progress charts, before/after photo comparison, and a daily habits checklist."
+version = "1.0.0"
+id = "artifacts/shape-by-arthur"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21110
+
+[services.development]
+run = "pnpm --filter @workspace/shape-by-arthur run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shape-by-arthur", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/shape-by-arthur/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21110"
+BASE_PATH = "/"
