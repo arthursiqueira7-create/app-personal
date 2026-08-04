@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Home, Dumbbell, Utensils, TrendingUp, Image as ImageIcon, CheckSquare, Settings } from "lucide-react";
+import { Home, Dumbbell, Utensils, TrendingUp, Image as ImageIcon, CheckSquare, UserCircle } from "lucide-react";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const [location] = useLocation();
@@ -11,7 +11,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     { href: "/progress", label: "Progress", icon: TrendingUp },
     { href: "/photos", label: "Photos", icon: ImageIcon },
     { href: "/habits", label: "Habits", icon: CheckSquare },
-    { href: "/settings", label: "Settings", icon: Settings },
+    { href: "/settings", label: "Profile", icon: UserCircle },
   ];
 
   return (

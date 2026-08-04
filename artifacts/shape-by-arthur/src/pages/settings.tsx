@@ -39,10 +39,10 @@ export default function Settings() {
         
         <header className="pt-4 md:pt-0">
           <h1 className="text-2xl font-bold font-display uppercase tracking-tight text-white mb-2">
-            System <span className="text-primary">Settings</span>
+            My <span className="text-primary">Profile</span>
           </h1>
           <p className="text-sm text-muted-foreground border-l-2 border-primary pl-3 py-1">
-            Configure your environment.
+            Arthur — athlete in progress.
           </p>
         </header>
 
@@ -65,7 +65,7 @@ export default function Settings() {
           
           <div className="mt-6 pt-6 border-t border-white/5">
             <h3 className="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-2">Primary Objective</h3>
-            <p className="text-sm text-white font-medium">Gain lean muscle mass to reach 65kg by December 2026, while managing digestion.</p>
+            <p className="text-sm text-white font-medium">Reach 65 kg by December 2026, gaining lean muscle and improving performance for footvolley.</p>
           </div>
         </div>
 
